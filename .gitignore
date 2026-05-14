@@ -1,0 +1,12 @@
+venvire/
+__pycache__/
+logs/
+
+.env
+
+*.ini
+*.pt
+.vscode/
+test.py
+datasets/
+training/runs/

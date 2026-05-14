@@ -1,0 +1,13 @@
+colorama==0.4.6
+ultralytics==8.4.14
+torch==2.10.0+cu130
+torchvision==0.25.0+cu130
+opencv-python==4.13.0.92
+tqdm==4.67.3
+PySide6==6.10.2
+python-dotenv==1.2.1
+pydantic_settings==2.12.0
+SQLAlchemy>=1.4.0
+psycopg2-binary==2.9.11
+bcrypt==4.3.0
+psutil>=5.9.0
